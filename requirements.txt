@@ -1,0 +1,9 @@
+```txt
+numpy
+pandas
+matplotlib
+seaborn
+statsmodels
+scipy
+arch
+yfinance
